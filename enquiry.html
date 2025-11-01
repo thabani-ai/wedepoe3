@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Enquiry — GreenSteps Foundation</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">GreenSteps Foundation</a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page enquiry-page">
+    <h1>Enquiry</h1>
+
+    <section aria-labelledby="enq-desc">
+      <h2 id="enq-desc">Ask about volunteering, sponsorships or events</h2>
+      <p>Use this form to enquire about availability, costs, or sponsorship opportunities.</p>
+
+      <form id="enquiry-form" action="#" novalidate>
+        <label for="enq-name">Full name</label>
+        <input id="enq-name" name="name" type="text" required minlength="2" />
+
+        <label for="enq-email">Email</label>
+        <input id="enq-email" name="email" type="email" required />
+
+        <label for="enq-phone">Phone</label>
+        <input id="enq-phone" name="phone" type="tel" pattern="^\+?[0-9\s\-]{7,20}$" />
+
+        <label for="enq-topic">Enquiry about</label>
+        <select id="enq-topic" name="topic" required>
+          <option value="">— Please choose —</option>
+          <option value="volunteer">Volunteer opportunities</option>
+          <option value="sponsorship">Sponsorship options</option>
+          <option value="events">Event availability</option>
+          <option value="education">Education resources</option>
+        </select>
+
+        <label for="enq-details">Details (what would you like to know?)</label>
+        <textarea id="enq-details" name="details" rows="5" required minlength="10"></textarea>
+
+        <button class="btn btn-primary" type="submit">Get Enquiry Response</button>
+      </form>
+
+      <div id="enquiry-response" aria-live="polite" class="muted" style="margin-top:1rem;"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>info@greensteps.org.za</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
